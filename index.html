@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TF.js Webcam Classifier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div class="space-background">
+    <div class="stars"></div>
+    <div class="planet"></div>
+  </div>
+
+  <main class="app-container">
+    <header class="hero-header">
+      <div class="badge">TF.JS POWERED</div>
+      <h1>WEBCAM <span class="highlight">CLASSIFIER</span></h1>
+      <p class="subtitle">Real-time Image Classification System</p>
+    </header>
+
+    <div class="dashboard-grid">
+      <div class="camera-section">
+        <div class="video-frame">
+          <video id="cam" autoplay playsinline width="320" height="240"></video>
+          <div class="overlay-scan"></div>
+        </div>
+
+        <div class="controls-bar">
+          <button id="start" class="btn-primary">
+            <span class="btn-text">INITIALIZE SENSORS</span>
+            <span class="btn-icon">➤</span>
+          </button>
+          <button id="stop" class="btn-primary"
+            style="background: linear-gradient(135deg, #ff4757, #ff6b81); box-shadow: 0 0 20px rgba(255, 71, 87, 0.3);">
+            <span class="btn-text">TERMINATE</span>
+            <span class="btn-icon">⏹</span>
+          </button>
+          <div id="status" class="status-indicator">SYSTEM IDLE</div>
+        </div>
+      </div>
+
+      <div class="analysis-section">
+        <div class="card-header">
+          <h3>LIVE INFERENCE</h3>
+          <div class="pulse-dot"></div>
+        </div>
+        <div class="card-body">
+          <pre id="pred">Waiting for video stream...</pre>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
